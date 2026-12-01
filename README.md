@@ -9,6 +9,8 @@
 [![PyPI](https://img.shields.io/pypi/v/ulanzi-mcp)](https://pypi.org/project/ulanzi-mcp/)
 [![GitHub](https://img.shields.io/github/license/jelloeater/ulanzi-mcp)](https://github.com/Jelloeater/ulanzi-mcp/blob/main/LICENSE)
 
+[![Ulanzi MCP server](https://mcprush.com/badge/ulanzi-mcp/card.svg)](https://mcprush.com/to/ulanzi-mcp?ref=badge)
+
 MCP server and CLI for the Ulanzi TC001 Smart Pixel Clock (AWTRIX3 firmware).
 
 ## Features
